@@ -1,194 +1,315 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:181717&height=200&section=header&text=Aditya%20Awaze&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Engineer%20%7C%20Mobile%20Application%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+Aditya Awaze
 
-<a href="https://linkedin.com/in/aditya-awaze-fullstack-engineer">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Building+scalable+fintech+%26+SaaS+products;React+Native+%7C+Node.js+%7C+PostgreSQL;2%2B+years+shipping+production+software;Open+to+new+opportunities+%F0%9F%9A%80&font=Fira%20Code&center=true&width=560&height=40&color=0A66C2&vCenter=true&size=20&pause=1200" alt="Typing SVG" />
-</a>
+Full Stack Engineer · Mobile Application Engineer
+
+Building production software across fintech, SaaS, and AI-powered marketplaces.
 
 <br/>
 
 <a href="https://linkedin.com/in/aditya-awaze-fullstack-engineer">
-  <img src="https://img.shields.io/badge/LinkedIn-Aditya%20Awaze-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://adityaawaze.github.io/my-portfolio">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="mailto:adityaawaze12@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=adityaawaze&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile views"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=adityaawaze&style=flat-square&color=0A66C2&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
-<br/>
+About Me
 
-## ⚡ Quick Facts
+I'm a Full Stack Engineer and Mobile Application Engineer with 2+ years of production experience building and shipping software across fintech, enterprise SaaS, and marketplace products.
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding gif" />
+My strongest area is the intersection of mobile development and backend architecture — taking a product from application architecture and API design through deployment and production operations.
 
-- 💻 **2+ years** of production software engineering experience
-- 📱 Built and shipped **3 live React Native applications**
-- 🚀 Experience across **fintech, enterprise SaaS, and marketplace** products
-- 🏗️ Deep focus on backend architecture, RBAC, and multi-tenant systems
-- ⚡ Reduced API response latency by **35%** in production
-- 📊 Shipped a SaaS platform with **47 modules, 67 DB models, 148K LOC**
-- 🔬 Published research in **IJRASET** and **IJRAR**
+3 live React Native applications shipped to production
 
-<br clear="right"/>
+35% API latency reduction through backend and architecture improvements
 
----
+Built a multi-tenant HRMS platform with 47 modules and 67 database models
 
-## 🛠️ Tech Stack
+Worked on a production codebase exceeding 148K LOC
 
-<div align="center">
+Built and maintained fintech workflows involving payments, wallets, recharges and referrals
 
-**Frontend & Mobile**
+Experienced with JWT, RBAC, PostgreSQL Row-Level Security and multi-tenant architecture
 
-<img src="https://skillicons.dev/icons?i=react,reactnative,js,ts,html,css&theme=dark" alt="Frontend and mobile technologies" />
+Research publications in IJRASET and IJRAR
 
-**Backend & APIs**
+Technology Stack
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,java&theme=dark" alt="Backend technologies" />
+Languages & Frameworks
 
-**Databases & Infrastructure**
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="42" height="42" alt="Express.js"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="42" height="42" alt="Java"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="42" height="42" alt="Spring Boot"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,git,github&theme=dark" alt="Databases and tools" />
+Databases, Tools & Delivery
 
-</div>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="42" height="42" alt="Redis"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="42" height="42" alt="Docker"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="42" height="42" alt="GitHub"/>
+</p>
 
-**Architecture & Engineering**
+Core engineering:
+React Native · React · Node.js · Express.js · Spring Boot · TypeScript · JavaScript · Java · PostgreSQL · MySQL · Redis · REST APIs · Socket.io
 
-![Multi-Tenant](https://img.shields.io/badge/-Multi--Tenant%20SaaS%20Architecture-2b2b2b?style=flat-square)
-![JWT](https://img.shields.io/badge/-JWT%20Authentication-2b2b2b?style=flat-square)
-![RBAC](https://img.shields.io/badge/-RBAC%20%26%20Permission%20Registries-2b2b2b?style=flat-square)
-![RLS](https://img.shields.io/badge/-PostgreSQL%20Row--Level%20Security-2b2b2b?style=flat-square)
-![Closure Tables](https://img.shields.io/badge/-Recursive%20Org%20Hierarchies-2b2b2b?style=flat-square)
-![REST](https://img.shields.io/badge/-REST%20API%20Design-2b2b2b?style=flat-square)
-![Modular](https://img.shields.io/badge/-Feature--First%20Modular%20Architecture-2b2b2b?style=flat-square)
-![Sockets](https://img.shields.io/badge/-Real--Time%20Notifications%20(Socket.io)-2b2b2b?style=flat-square)
-![Deploy](https://img.shields.io/badge/-Play%20Store%20%26%20App%20Store%20Deployment-2b2b2b?style=flat-square)
+Architecture:
+Multi-Tenant SaaS · RBAC · JWT Authentication · Permission Registry · Row-Level Security · Closure Tables · Feature-First Architecture · Scalable API Design
 
----
+Mobile delivery:
+React Native CLI · Google Play Store · Apple App Store · Push Notifications · Real-Time Features
 
-## 💼 Professional Experience
-
-<table>
-<tr><td>
-
-### 🟢 Senior Software Engineer — RSK Online Services Pvt. Ltd.
-*June 2026 – August 2026 · Nagpur, Maharashtra*
-
-- Led architecture and development across **RSKPay**, **OnMarQ360**, and **PairPinnacle**
-- Worked across React Native mobile applications and full-stack systems
-- Reduced API response latency by **35%**
-- Built a reusable React Native CLI architecture framework to accelerate mobile product delivery
-
-</td></tr>
-<tr><td>
-
-### 🔵 Software Developer Intern — RSK Online Services Pvt. Ltd.
-*May 2025 – May 2026 · Nagpur, Maharashtra*
-
-- Maintained and extended **RSKPay**, a fintech app — recharges, bill payments, wallet, cashback, referrals — **100K+ downloads, 4.3★ (628 reviews)**
-- Integrated payment gateways, real-time push notifications, and transaction encryption
-- Co-developed **PairPinnacle**, an AI-powered influencer-brand marketplace
-- Owned full-stack development of **OnMarQ360**, an enterprise HRMS SaaS platform
-- Designed multi-tenant backend using Node.js, Express, PostgreSQL, JWT-based RBAC, Row-Level Security, and closure tables
-- Built HRMS modules: GPS geofencing attendance, automated payroll, 360° reviews, leave management, real-time analytics
-- Scaled OnMarQ360 to **148K LOC · 47 modules · 67 DB models**
-
-</td></tr>
-<tr><td>
-
-### ⚪ Junior Software Developer Intern — PugArch Technology Pvt. Ltd.
-*June 2024 – November 2024 · Nagpur, Maharashtra*
-
-- Contributed to production software development and full-stack engineering workflows
-- Worked with codebase standards and team-based engineering practices
-
-</td></tr>
-</table>
-
----
-
-## 🚀 Featured Engineering Work
+What I Build
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>📲 RSKPay</h3>
-      <i>React Native · Fintech · Payment Gateways</i><br/><br/>
-      Production fintech mobile app supporting recharges, bill payments, wallet services, cashback, and a lifetime referral system.<br/><br/>
-      <img src="https://img.shields.io/badge/Downloads-100K%2B-success?style=flat-square" /><br/>
-      <img src="https://img.shields.io/badge/Rating-4.3★-yellow?style=flat-square" />
-    </td>
-    <td width="33%" valign="top">
-      <h3>🏢 OnMarQ360</h3>
-      <i>Node.js · Express · PostgreSQL · React Native</i><br/><br/>
-      Enterprise HRMS platform: multi-tenant architecture, JWT-based RBAC, Row-Level Security, recursive org hierarchy, GPS geofencing attendance, automated payroll, leave management, 360° reviews, real-time analytics.<br/><br/>
-      <img src="https://img.shields.io/badge/Modules-47-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/LOC-148K-blue?style=flat-square" />
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤝 PairPinnacle</h3>
-      <i>React Native · AI · Marketplace</i><br/><br/>
-      AI-powered influencer-brand marketplace featuring matchmaking, campaign management, and in-app purchase workflows.
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+Production Mobile Apps
+
+I build React Native applications from architecture through store release, including authentication, payments, real-time features, notifications and production API integration.
+
+</td>
+<td width="50%" valign="top">
+
+️ Backend & SaaS Systems
+
+I design backend systems around clear APIs, tenant isolation, permissions, organization hierarchies, database security and maintainable module boundaries.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+Fintech Products
+
+Experience with wallet systems, bill payments, recharges, cashback, referrals, payment gateways and transaction-sensitive workflows.
+
+</td>
+<td width="50%" valign="top">
+
+AI & Marketplace Products
+
+Experience building product workflows around AI matchmaking, campaign management, marketplace interactions and in-app purchases.
+
+</td>
+</tr>
 </table>
 
----
+Experience
 
-## 🔬 Research Publications
+Senior Software Engineer · RSK Online Services Pvt. Ltd.
 
-- **Connect2NGO** — Integrated digital platform to enhance transparency and collaboration in the NGO sector. Built with Spring Boot, MySQL, JWT auth. *(IJRASET)*
-- **Online Test Portal** — Automated examination platform with auto-grading and webcam-based proctoring. *(IJRAR)*
+June 2026 – August 2026 · Nagpur, Maharashtra
 
----
+Led architecture and development across RSKPay, OnMarQ360 and PairPinnacle.
 
-## 🎓 Education
+Worked across React Native mobile applications and full-stack systems.
 
-**Bachelor of Technology — Information Technology**
+Reduced API response latency by 35%.
+
+Built a reusable React Native CLI architecture framework to accelerate mobile product delivery.
+
+Software Developer Intern · RSK Online Services Pvt. Ltd.
+
+May 2025 – May 2026 · Nagpur, Maharashtra
+
+Maintained and extended RSKPay, a fintech application covering recharges, bill payments, wallet services, cashback and referrals.
+
+Integrated payment gateways, real-time push notifications and transaction encryption.
+
+Helped ship RSKPay to 100K+ downloads with a 4.3 rating based on 628 reviews.
+
+Co-developed PairPinnacle, an AI-powered influencer-brand marketplace.
+
+Owned full-stack development of OnMarQ360, an enterprise HRMS SaaS platform.
+
+Designed multi-tenant backend architecture using Node.js, Express, PostgreSQL, JWT-based RBAC, Row-Level Security and closure tables.
+
+Built GPS geofencing attendance, automated payroll, 360° reviews, leave management and real-time HR analytics.
+
+Scaled OnMarQ360 to 148K LOC · 47 modules · 67 database models.
+
+Junior Software Developer Intern · PugArch Technology Pvt. Ltd.
+
+June 2024 – November 2024 · Nagpur, Maharashtra
+
+Contributed to production software development and full-stack engineering workflows.
+
+Worked with codebase standards and team-based engineering practices.
+
+Selected Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+RSKPay
+
+React Native · Fintech
+
+Production fintech application supporting:
+
+Recharges & bill payments
+
+Wallet services
+
+Cashback engine
+
+Lifetime referrals
+
+Payment gateways
+
+Push notifications
+
+100K+ downloads · 4.3
+
+</td>
+<td width="33%" valign="top">
+
+OnMarQ360
+
+Node.js · PostgreSQL · React Native
+
+Enterprise HRMS SaaS with:
+
+Multi-tenancy
+
+JWT + RBAC
+
+PostgreSQL RLS
+
+Closure-table hierarchy
+
+GPS attendance
+
+Payroll
+
+Reviews & leave
+
+Real-time analytics
+
+47 modules · 67 DB models
+
+</td>
+<td width="33%" valign="top">
+
+PairPinnacle
+
+React Native · AI · Marketplace
+
+AI-powered influencer-brand marketplace with:
+
+AI matchmaking
+
+Campaign management
+
+Marketplace workflows
+
+In-app purchases
+
+5.0 Play Store rating
+
+</td>
+</tr>
+</table>
+
+Research
+
+Connect2NGO
+
+Integrated digital platform designed to improve transparency and collaboration in the NGO sector.
+
+Spring Boot · MySQL · JWT
+
+Read publication →
+
+Online Test Portal
+
+Automated examination platform featuring auto-grading and webcam-based proctoring.
+
+Read publication →
+
+Education
+
+Bachelor of Technology — Information Technology
 Priyadarshini Bhagwati College of Engineering, Nagpur
-*November 2022 – June 2026*
+November 2022 – June 2026
 
-## 📜 Certifications
+Certifications
 
-![Foundations](https://img.shields.io/badge/Google-Foundations%20of%20Cybersecurity-4285F4?style=flat-square&logo=google&logoColor=white)
-![PlayItSafe](https://img.shields.io/badge/Google-Play%20It%20Safe-4285F4?style=flat-square&logo=google&logoColor=white)
-![ConnectProtect](https://img.shields.io/badge/Google-Connect%20%26%20Protect-4285F4?style=flat-square&logo=google&logoColor=white)
-![SoundAlarm](https://img.shields.io/badge/Google-Sound%20the%20Alarm-4285F4?style=flat-square&logo=google&logoColor=white)
-![AutomatePython](https://img.shields.io/badge/Google-Automate%20with%20Python-4285F4?style=flat-square&logo=google&logoColor=white)
+Foundations of Cybersecurity · Play It Safe: Manage Security Risks · Connect and Protect: Networks and Network Security · Sound the Alarm: Detection and Response · Automate Cybersecurity Tasks with Python
 
----
+Google / Coursera
 
-## 📈 GitHub Stats
+GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=adityaawaze&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&cache_seconds=86400" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=adityaawaze&hide_border=true&theme=tokyonight" alt="GitHub Streak" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=adityaawaze&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&cache_seconds=86400" alt="Aditya's GitHub Stats" height="165"/>
+&nbsp;
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=adityaawaze&hide_border=true&theme=transparent" alt="GitHub Streak" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaawaze&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=86400" alt="Top Languages" />
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaawaze&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=adityaawaze&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaawaze&layout=compact&hide_border=true&theme=transparent&cache_seconds=86400" alt="Top Languages"/>
 
 </div>
 
----
+Note: GitHub stats cards are third-party generated images and can occasionally be unavailable because of API/rate-limit issues. The rest of this README does not depend on them.
+
+Let's Connect
 
 <div align="center">
 
-### 💬 Let's build something great together
+<a href="https://linkedin.com/in/aditya-awaze-fullstack-engineer">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://adityaawaze.github.io/my-portfolio">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="mailto:adityaawaze12@gmail.com">
+  <img src="https://img.shields.io/badge/Email-adityaawaze12%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-<img src="https://img.shields.io/badge/Open%20to-Full--Stack%20%2F%20Mobile%20Roles-success?style=for-the-badge" />
+<br/><br/>
 
-<sub>Building scalable products, solving complex engineering problems, and continuously learning.</sub>
+Open to Full Stack · Backend · React Native · Mobile Engineering opportunities
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:181717,100:0A66C2&height=120&section=footer" width="100%"/>
+</div>
+
+<div align="center">
+
+<sub>Build systems that scale. Ship products that matter.</sub>
 
 </div>
