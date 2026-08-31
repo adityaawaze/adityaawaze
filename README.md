@@ -178,18 +178,18 @@ Priyadarshini Bhagwati College of Engineering, Nagpur
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=adityaawaze&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&cache_seconds=86400" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=adityaawaze&hide_border=true&theme=tokyonight" alt="GitHub Streak" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=adityaawaze&show_icons=true&hide_border=true&rank_icon=github&theme=default&cache_seconds=86400" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=adityaawaze&hide_border=true&theme=default" alt="GitHub Streak" height="165" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaawaze&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=86400" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaawaze&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaawaze&layout=compact&hide_border=true&theme=default&cache_seconds=86400" alt="Top Languages" />
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=adityaawaze&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaawaze&theme=minimal&hide_border=true" alt="Activity Graph" width="100%"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=adityaawaze&theme=flat&no-frame=true&row=1&column=7" alt="Trophies" />
 
 <br/><br/>
 
